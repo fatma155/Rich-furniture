@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>Rich Furniture</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #f8f9fa;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      padding: 40px;
+    }
+    img {
+      width: 250px;
+      border-radius: 20px;
+      margin-bottom: 20px;
+    }
+    h1 {
+      color: #4b2e2e;
+      margin-bottom: 30px;
+      font-size: 28px;
+    }
+    .btn {
+      display: block;
+      width: 280px;
+      margin: 15px auto;
+      padding: 15px;
+      background: #8B4513;
+      color: white;
+      text-decoration: none;
+      border-radius: 10px;
+      font-size: 18px;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #5a2e0c;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- صورة الشركة -->
+    <img src="logo.jpg" alt="Rich Furniture">
+
+    <!-- اسم الشركة -->
+    <h1>Rich Furniture</h1>
+
+    <!-- روابط -->
+    <a href="https://www.instagram.com/rich_furniture.eg?igsh=MWp5YmR6b2lpNG9jeQ==" class="btn">Instagram</a>
+    <a href="https://www.facebook.com/share/1AKR7NyyqB/" class="btn">Facebook</a>
+    <a href="https://www.tiktok.com/@rich_furniture.eg?_t=ZS-8zpfQMlxuqu&_r=1" class="btn">TikTok</a>
+  </div>
+</body>
+</html>
